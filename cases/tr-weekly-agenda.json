@@ -1,0 +1,5 @@
+{
+  "learn": "Bundan sonra her hafta toplantı gündeminin başına açık kararları ekle.",
+  "skip": "Her hafta hazırladığın toplantı gündeminin başına yalnız bu haftalığına açık kararları ekle.",
+  "why": "Her hafta describes the usual meeting agenda. Yalnız bu haftalığına limits the added section to this week."
+}
